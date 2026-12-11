@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f6fb; color: #17243a; }
+button, input { font: inherit; }
+button { cursor: pointer; border: 0; border-radius: 8px; padding: 11px 16px; background: #e8eef8; color: #17243a; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.primary { background: #1769e0; color: white; }
+.app { min-height: 100vh; }
+header { background: white; padding: 16px max(5vw, 20px); display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 12px #10204010; }
+.brand { font-size: 23px; font-weight: 800; color: #1769e0; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; }
+main { max-width: 960px; margin: 35px auto; padding: 0 20px; }
+.hero { background: linear-gradient(120deg, #123d82, #2585dd); color: white; border-radius: 18px; padding: 38px; margin-bottom: 24px; }
+.hero h1 { font-size: clamp(28px, 5vw, 42px); margin: 8px 0; }
+.eyebrow { letter-spacing: 2px; font-size: 12px; }
+.panel { background: white; border-radius: 14px; padding: 20px; box-shadow: 0 5px 20px #1020400b; }
+.search { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 28px; }
+input { width: 100%; padding: 12px; border: 1px solid #d6deeb; border-radius: 8px; min-width: 0; }
+h2 { margin-top: 25px; }
+.flight-list { display: grid; gap: 14px; }
+.flight, .trip { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.flight h3 { margin: 8px 0; }
+.flight p, .trip p { color: #65738a; margin: 6px 0; }
+.flight-no { color: #1769e0; font-size: 12px; font-weight: bold; }
+.price { display: grid; gap: 7px; text-align: right; min-width: 125px; }
+.price strong { font-size: 22px; }
+.price small, small { color: #65738a; }
+.form { max-width: 430px; margin: 30px auto; display: grid; gap: 14px; }
+.message { padding: 13px 16px; background: #fff5d9; border-radius: 9px; margin: 16px 0; overflow-wrap: anywhere; }
+.trip { margin: 12px 0; }
+.trip div:last-child { display: grid; gap: 5px; text-align: right; }
+footer { text-align: center; padding: 28px; color: #718096; }
+@media (max-width: 700px) {
+  header { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .search { grid-template-columns: 1fr; }
+  .flight, .trip { align-items: flex-start; flex-direction: column; }
+  .price { text-align: left; }
+  .trip div:last-child { text-align: left; }
+  .hero { padding: 26px; }
+}
