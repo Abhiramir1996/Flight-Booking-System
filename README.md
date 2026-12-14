@@ -1,6 +1,6 @@
 # Simple Flight Booking System
 
-Beginner-friendly Django REST Framework + React starter project.
+Django REST Framework + React starter project.
 
 ## Features
 - User registration (new accounts are Pending)
@@ -59,8 +59,3 @@ Open http://localhost:5173.
 - `GET /api/flights/?source=DEL&destination=COK&date=2026-12-20`
 - `POST /api/bookings/` (JSON: `{"flight": 1}`)
 - `GET /api/bookings/`
-
-All endpoints except registration and login require JWT authentication, except flight listing is public.
-
-## Notes
-This is an educational starter project. Payment is not connected to a real payment provider.
